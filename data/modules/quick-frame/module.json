@@ -1,0 +1,6 @@
+{
+	"id": "quick-frame",
+	"title": "Quick Frame",
+	"version": "1.0.0",
+	"entry": "index.js"
+}

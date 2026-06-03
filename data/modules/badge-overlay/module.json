@@ -1,0 +1,7 @@
+{
+	"id": "badge-overlay",
+	"title": "Badge Overlay",
+	"version": "1.0.0",
+	"entry": "index.js",
+	"dependencies": [{ "id": "quick-frame" }]
+}
